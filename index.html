@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dimas Bayu Prasogi · IT & Web Developer</title>
-<meta name="description" content="Portofolio Dimas Bayu Prasogi, IT & Web Developer di Jakarta. Aplikasi Laravel, perawatan situs, dan pengalaman lima peran sejak 2022.">
+<meta name="description" content="Portofolio Dimas Bayu Prasogi, IT & Web Developer di Jakarta. Aplikasi Laravel, toko online sinarmaselektronik.com, perawatan situs, dan pengalaman lima peran sejak 2022.">
 <meta name="theme-color" content="#05061a">
 <meta property="og:title" content="Dimas Bayu Prasogi · IT & Web Developer">
 <meta property="og:description" content="Dari formulir kertas ke aplikasi harian. Portofolio Dimas Bayu Prasogi, IT & Web Developer di Jakarta.">
@@ -87,11 +87,13 @@ section{scroll-margin-top:80px}
 .proj p{color:var(--mute);max-width:56ch;margin-top:6px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .chips span{font:11px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--line);border-radius:4px;padding:3px 8px}
-@media (max-width:800px){.projs{grid-template-columns:1fr}}
+.proj.wide{grid-column:1/-1}
+.proj.wide .pane{aspect-ratio:16/8}
+@media (max-width:800px){.projs{grid-template-columns:1fr}.proj.wide .pane{aspect-ratio:4/3.3}}
 
 /* ruang proyek: kamera terbang menembus karya yang melayang (dipakai kalau WebGL jalan) */
 #proyek .space{display:none}
-#proyek.ruang{padding:0;height:640vh;scroll-margin-top:0;background:#070b2e}
+#proyek.ruang{padding:0;height:820vh;scroll-margin-top:0;background:#070b2e}
 #proyek.ruang .flat{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #proyek.ruang .space{display:block;position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:#fff;
   background:radial-gradient(ellipse 60% 55% at 50% 42%,rgba(47,60,255,.32),transparent 72%),#070b2e}
@@ -195,7 +197,7 @@ section{scroll-margin-top:80px}
     <h1 id="word">Dari formulir kertas<br>ke aplikasi harian</h1>
   </div>
   <div class="hBot wrap">
-    <p class="tag">Saya membangun aplikasi Laravel untuk sales, teknisi, dan bagian pengadaan, dan merawat situs perusahaan itsscale.com.</p>
+    <p class="tag">Saya membangun aplikasi Laravel untuk sales, teknisi, dan pengadaan, toko online sinarmaselektronik.com, dan merawat situs itsscale.com.</p>
     <a class="hMail mono" href="mailto:dimasbayuprasogi@gmail.com">dimasbayuprasogi@gmail.com</a>
   </div>
 </header>
@@ -206,6 +208,7 @@ section{scroll-margin-top:80px}
       <div><p class="big">IT & Web Developer di PT Internasional Teknik Solusindo, Jakarta. Saya membangun aplikasi Laravel untuk orang-orang di lapangan: sales, teknisi, dan bagian pengadaan.</p>
         <ul class="ticks">
           <li>Membangun aplikasi internal dengan Laravel</li>
+          <li>Membangun toko online sinarmaselektronik.com</li>
           <li>Merawat situs perusahaan itsscale.com</li>
           <li>Mengelola jaringan dan dukungan IT kantor</li>
           <li>Kuliah Teknik Informatika, Universitas Dian Nusantara</li>
@@ -225,8 +228,11 @@ section{scroll-margin-top:80px}
       </div>
     </div>
     <div class="flat wrap">
-    <div class="secHead"><h2>Proyek</h2><p class="lbl">2 proyek · masih berjalan</p></div>
+    <div class="secHead"><h2>Proyek</h2><p class="lbl">3 proyek · sudah online dan berjalan</p></div>
     <div class="projs">
+      <article class="proj wide"><div class="pane" style="background:#c9d3ee"><img src="img/sinarmas.jpg" width="1200" height="750" loading="lazy" alt="Halaman Semua Produk di sinarmaselektronik.com: menu kategori, filter merek, dan kartu produk kulkas dengan harga diskon."></div>
+        <h3>Toko online Sinar Mas Elektronik</h3><p>Toko online untuk toko elektronik di Tambora, Jakarta Barat: katalog produk per kategori dan merek, pencarian, keranjang belanja, dan pemesanan lewat WhatsApp, dengan panel admin di belakangnya. <a href="https://sinarmaselektronik.com" rel="noopener">sinarmaselektronik.com ↗</a></p>
+        <div class="chips"><span>Laravel</span><span>Vite</span><span>E-commerce</span><span>WhatsApp</span></div></article>
       <article class="proj"><div class="pane" style="background:#f0b99c"><img src="img/itsformapp.jpg" width="1200" height="753" loading="lazy" alt="Dashboard itsformapp dengan notifikasi follow-up sales dan ringkasan formulir. Nama orang disamarkan."></div>
         <h3>itsformapp</h3><p>Aplikasi internal yang menggantikan formulir kertas: SPK servis, penilaian kinerja teknisi, peminjaman barang, surat jalan, dan kunjungan dengan template WhatsApp. Aplikasi internal, jadi tidak ada demo publik.</p>
         <div class="chips"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>Blade</span></div></article>
@@ -256,7 +262,7 @@ section{scroll-margin-top:80px}
     <h2>Bukan baru mulai</h2>
     <div class="rows">
       <div class="row"><h3>4 tahun bekerja</h3><div><span class="th">'22</span><p><b>Sejak November 2022.</b> Telemarketing, teknisi, procurement, sales, lalu web developer.</p></div></div>
-      <div class="row"><h3>2 proyek berjalan</h3><div><span class="th"><img src="img/itsscale.webp" alt="" loading="lazy"></span><p><b>itsformapp dan itsscale.com.</b> Satu aplikasi internal Laravel, satu situs perusahaan yang saya rawat.</p></div></div>
+      <div class="row"><h3>3 proyek berjalan</h3><div><span class="th"><img src="img/sinarmas.jpg" alt="" loading="lazy"></span><p><b>sinarmaselektronik.com, itsformapp, dan itsscale.com.</b> Satu toko online, satu aplikasi internal Laravel, dan satu situs perusahaan yang saya rawat.</p></div></div>
       <div class="row"><h3>Laravel setiap hari</h3><div><span class="th">&lt;/&gt;</span><p><b>Laravel, PHP, MySQL, SQL Server.</b> Dikerjakan di VS Code dan Laragon, disimpan di Git dan GitHub. Juga Python &amp; Flask.</p></div></div>
       <div class="row"><h3>Paham sisi pengguna</h3><div><span class="th">5</span><p><b>Pernah di kursi mereka.</b> Sebagai sales dan procurement, saya tahu data apa yang sebenarnya dibutuhkan tim.</p></div></div>
     </div>
@@ -268,7 +274,7 @@ section{scroll-margin-top:80px}
       <details><summary>Apa yang sedang dikerjakan sekarang?</summary><p>Dua proyek di PT Internasional Teknik Solusindo: itsformapp, aplikasi internal Laravel yang menggantikan formulir kertas, dan perawatan situs itsscale.com.</p></details>
       <details><summary>Kenapa jalurnya berbelok ke web development?</summary><p>Jalan saya ke web development tidak lurus: telemarketing, magang teknisi, procurement, lalu sales assistant. Pengalaman itu membuat saya paham kebutuhan orang yang memakai sistemnya: sales butuh data pelanggan rapi, pengadaan butuh stok jelas, teknisi butuh laporan cepat. Itu yang saya bawa saat membangun aplikasi.</p></details>
       <details><summary>Tools apa yang dipakai?</summary><p>Web: Laravel, PHP, Python &amp; Flask, HTML, CSS, JavaScript. Database: SQL, MySQL, Microsoft SQL Server. Harian: VS Code, XAMPP, Laragon, Git &amp; GitHub, Microsoft Excel. IT support: troubleshooting hardware dan software, jaringan LAN/WAN, perawatan website dan SEO.</p></details>
-      <details><summary>Apakah ada demo aplikasinya?</summary><p>itsformapp adalah aplikasi internal perusahaan, jadi tidak ada demo publik. Situs itsscale.com bisa dibuka langsung.</p></details>
+      <details><summary>Apakah ada demo aplikasinya?</summary><p>Toko online sinarmaselektronik.com dan situs itsscale.com bisa dibuka langsung. itsformapp adalah aplikasi internal perusahaan, jadi tidak ada demo publik.</p></details>
       <details><summary>Bagaimana cara menghubungi?</summary><p>Lewat email dimasbayuprasogi@gmail.com atau LinkedIn. CV terbaru sedang diperbarui.</p></details>
     </div>
   </section>
@@ -471,6 +477,8 @@ R.setPixelRatio(Math.min(2,devicePixelRatio));R.outputEncoding=T.sRGBEncoding;
 const scene=new T.Scene(),cam=new T.PerspectiveCamera(40,1,.1,140);
 const W=3.2,GAP=8,clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),pad=n=>String(n).padStart(2,'0');
 const items=[
+  {img:'img/sinarmas.jpg',ar:1200/750,kind:'Toko online',title:'Sinar Mas Elektronik',text:'Toko online untuk toko elektronik di Jakarta Barat: katalog, pencarian, keranjang, dan pesan lewat WhatsApp.',chips:['Laravel','Vite','E-commerce'],link:'https://sinarmaselektronik.com',linkText:'Buka sinarmaselektronik.com ↗'},
+  {panel:{lbl:'sinarmaselektronik.com · fitur',lines:['Katalog per kategori','Cari produk & merek','Keranjang belanja','Pesan via WhatsApp','Panel admin']},kind:'Di dalam toko',title:'Dari katalog sampai pesan',text:'Pembeli memilih barang, mengisi keranjang, lalu bertanya atau memesan lewat WhatsApp toko.'},
   {img:'img/itsformapp.jpg',ar:1200/753,kind:'Aplikasi internal',title:'itsformapp',text:'Menggantikan formulir kertas di kantor. Aplikasi internal, jadi tidak ada demo publik.',chips:['Laravel','PHP','MySQL','Blade']},
   {panel:{lbl:'itsformapp · modul',lines:['SPK servis','Penilaian teknisi','Peminjaman barang','Surat jalan','Kunjungan + WhatsApp']},kind:'Di dalam itsformapp',title:'Lima formulir, satu aplikasi',text:'Tiap modul menggantikan satu formulir kertas yang dulu diisi manual.'},
   {img:'img/itsscale.webp',ar:1680/966,kind:'Situs perusahaan',title:'itsscale.com',text:'Situs perusahaan timbangan digital yang saya rawat.',chips:['Website','SEO','Maintenance'],link:'https://itsscale.com',linkText:'Buka itsscale.com ↗'},
@@ -478,7 +486,7 @@ const items=[
   {panel:{lbl:'dipakai setiap hari',lines:['Laravel · PHP','MySQL · SQL Server','Python · Flask','Git · GitHub']},kind:'Alat kerja',title:'Tools harian',text:'Dikerjakan di VS Code dan Laragon.'},
   {panel:{lbl:'berikutnya',lines:['Proyek','Anda?'],cta:true},kind:'Slot terbuka',title:'Proyek berikutnya',text:'Ada aplikasi atau situs yang perlu dibangun?',link:'#kontak',linkText:'Hubungi saya'}
 ];
-const N=items.length,XS=[0,1.5,-1.4,1.3,-1.2,0],YS=[0,.55,-.45,.5,-.35,0];
+const N=items.length,XS=[0,1.5,-1.4,1.3,-1.2,1.4,-1.3,0],YS=[0,.55,-.45,.5,-.35,.5,-.4,0];
 document.getElementById('rTot').textContent='dari '+pad(N);
 
 // panel teks digambar di kanvas 2D lalu jadi tekstur
